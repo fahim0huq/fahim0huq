@@ -12,17 +12,17 @@ I ship complete products: the app, the API behind it, sign-in, payments and test
 | Project | What it does | Built with |
 |---|---|---|
 | [**OsudSheba**](https://github.com/fahim0huq/osudsheba-) | Medicine reminders in Bangla and English for older adults, with prescription scanning and carrier-billing subscriptions. | Flutter, Riverpod, Node.js, Express, Firebase, Gemini |
-| [**AccessWatch**](https://github.com/fahim0huq/AccessWatch) | Shows who a flood has cut off and how to reach them, from NASA-ISRO NISAR radar. Built for NASA Space Apps 2026 | Flutter, Riverpod, Python, GeoPandas, GitHub Actions |
+| [**AccessWatch**](https://github.com/fahim0huq/AccessWatch) | Shows who a flood has cut off and how to reach them, from NASA-ISRO NISAR radar. Built for NASA Space Apps 2026. [Live demo](https://fahim0huq.github.io/AccessWatch/) | Flutter, Riverpod, Python, GeoPandas, GitHub Actions |
 | [**ISSB IQ Prep**](https://github.com/fahim0huq/IQ-ISSB) | Timed IQ practice, teacher-made tests with join codes, and a scoreboard | Flutter, Provider, Hive, Firestore, PHP |
 | [**OsudSheba Web**](https://github.com/fahim0huq/osudsheba-web) | Website and subscription portal for OsudSheba | Next.js, TypeScript, Tailwind CSS |
 | [**Echorithm**](https://github.com/fahim0huq/echorithm_app) | Personalised news app with search, bookmarks and dark mode | Flutter, REST API |
 
 ## Tools I use
 
-**Mobile:** Flutter, Dart, Riverpod, Provider, GoRouter, Hive
-**Back end:** Node.js, Express, REST APIs, Firebase, ASP.NET Core (learning)
-**Web:** React, Next.js, TypeScript, Tailwind CSS
-**AI / ML:** PyTorch, scikit-learn, Gemini API
+- **Mobile:** Flutter, Dart, Riverpod, Provider, GoRouter, Hive
+- **Back end:** Node.js, Express, REST APIs, Firebase, ASP.NET Core (learning)
+- **Web:** React, Next.js, TypeScript, Tailwind CSS
+- **AI / ML:** PyTorch, scikit-learn, Gemini API
 
 ## Also
 
